@@ -17,11 +17,11 @@ verifyDepsBeforeRun: warn
 
 overrides:
   '@wagmi/connectors': "6.2.0"
-  ws: "8.21.0"
-  axios: "1.12.0"
+  ws: "8.23.1"
+  axios: "1.22.0"
   tar-fs: "2.1.4"
-  node-forge: "1.3.2"
-  brace-expansion: "1.1.12"
+  node-forge: "1.4.4"
+  brace-expansion: "1.1.22"
   js-yaml: "4.1.1"
   "@noble/hashes": "1.8.0"
   "vite-plugin-dts>brace-expansion": "2.0.2"
@@ -29,6 +29,9 @@ overrides:
   handlebars: "4.7.10"
   dompurify: "3.4.17"
   shell-quote: "1.12.0"
+  "@walletconnect/core>es-toolkit": "1.53.2"
+  "@walletconnect/universal-provider>es-toolkit": "1.53.2"
+  "@opentelemetry/resources@<2.12.1": "2.12.1"
 
 # pnpm 11+: allowlisted dependency install scripts (required for native addons).
 # Replaces pnpm 10's onlyBuiltDependencies — same policy: only these two packages may run build scripts.

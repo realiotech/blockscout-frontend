@@ -1,7 +1,7 @@
 {
   "name": "blockscout-frontend",
   "version": "1.0.0",
-  "private": false,
+  "private": true,
   "homepage": "https://github.com/blockscout/frontend#readme",
   "engines": {
     "node": ">=22.14.0",
@@ -84,7 +84,7 @@
     "@opentelemetry/exporter-jaeger": "2.8.0",
     "@opentelemetry/exporter-metrics-otlp-proto": "0.218.0",
     "@opentelemetry/exporter-trace-otlp-http": "0.218.0",
-    "@opentelemetry/resources": "2.8.0",
+    "@opentelemetry/resources": "2.12.1",
     "@opentelemetry/sdk-metrics": "2.8.0",
     "@opentelemetry/sdk-node": "0.218.0",
     "@opentelemetry/sdk-trace-node": "2.8.0",
@@ -117,7 +117,7 @@
     "dayjs": "^1.11.21",
     "dom-to-image": "^2.6.0",
     "dotenv": "17.3.1",
-    "es-toolkit": "1.39.10",
+    "es-toolkit": "1.53.2",
     "esbuild": "0.25.12",
     "focus-visible": "^5.2.1",
     "gradient-avatar": "git+https://github.com/blockscout/gradient-avatar.git",
@@ -128,7 +128,7 @@
     "magic-bytes.js": "1.8.0",
     "mixpanel-browser": "2.67.0",
     "monaco-editor": "0.52.2",
-    "next": "16.4.2",
+    "next": "16.4.6",
     "next-themes": "0.4.4",
     "nextjs-routes": "2.2.5",
     "node-fetch": "^3.3.2",
@@ -190,7 +190,7 @@
     "css-loader": "^6.11.0",
     "dotenv-cli": "^6.0.0",
     "eslint": "9.39.2",
-    "eslint-config-next": "16.4.2",
+    "eslint-config-next": "16.4.6",
     "eslint-plugin-boundaries": "6.0.2",
     "eslint-plugin-consistent-default-export-name": "^0.0.15",
     "eslint-plugin-import": "2.31.0",
@@ -219,7 +219,7 @@
     "vite-tsconfig-paths": "5.1.4",
     "vitest": "4.1.7",
     "vitest-fetch-mock": "0.4.5",
-    "ws": "8.21.0"
+    "ws": "8.23.1"
   },
   "lint-staged": {
     "*.{js,jsx,ts,tsx}": "eslint --cache --fix"
