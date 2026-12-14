@@ -32,6 +32,7 @@ overrides:
   "@walletconnect/core>es-toolkit": "1.53.2"
   "@walletconnect/universal-provider>es-toolkit": "1.53.2"
   "@opentelemetry/resources@<2.12.1": "2.12.1"
+  "@dynamic-labs/iconic>sharp": "0.35.5"
 
 # pnpm 11+: allowlisted dependency install scripts (required for native addons).
 # Replaces pnpm 10's onlyBuiltDependencies — same policy: only these two packages may run build scripts.
