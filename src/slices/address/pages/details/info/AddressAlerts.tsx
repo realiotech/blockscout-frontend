@@ -2,6 +2,7 @@
 
 import { Flex, chakra } from '@chakra-ui/react';
 import React from 'react';
+import xss from 'xss';
 
 import type { AddressMetadataTagFormatted } from 'src/features/address-metadata/types/client';
 
@@ -45,7 +46,7 @@ const AddressAlerts = ({ tags, isScamToken, className }: Props) => {
             },
           }}
         >
-          <div dangerouslySetInnerHTML={{ __html: noteTag.meta?.data ?? '' }}/>
+          <div dangerouslySetInnerHTML={{ __html: xss(noteTag.meta?.data ?? '') }}/>
         </Alert>
       )) }
     </Flex>
